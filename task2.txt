@@ -1,0 +1,15 @@
+Task 2: Breadth-First Search (BFS) Trace
+
+Order of visited nodes: A, C, B, D, E, G, F
+
+Detailed Trace:
+1. Start at A. Mark A visited and Enqueue A. (Queue: [A])
+2. Dequeue A. Adjacency list: C, B, D. Enqueue unvisited neighbors C, B, D and mark them visited. (Queue: [C, B, D])
+3. Dequeue C. Adjacency list: A, B, D. All are already visited/in queue. (Queue: [B, D])
+4. Dequeue B. Adjacency list: A, C, E, G. Enqueue unvisited neighbors E, G and mark them visited. (Queue: [D, E, G])
+5. Dequeue D. Adjacency list: C, A. All are already visited. (Queue: [E, G])
+6. Dequeue E. Adjacency list: G, F, B. Enqueue unvisited neighbor F and mark it visited. (Queue: [G, F])
+7. Dequeue G. Adjacency list: F, B. All are already visited. (Queue: [F])
+8. Dequeue F. Adjacency list: G, E. All are already visited. (Queue: [])
+   - Queue is empty. Traversal complete.
+

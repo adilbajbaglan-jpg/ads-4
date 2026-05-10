@@ -1,0 +1,22 @@
+Task 1: Depth-First Search (DFS) Trace
+
+Order of visited nodes: A, C, B, E, G, F, D
+
+Detailed Trace:
+1. dfs(A): Mark A visited. Adjacency list: C, B, D. Go to first unvisited neighbor, C.
+2. dfs(C): Mark C visited. Adjacency list: A, B, D. A is visited. Go to next unvisited neighbor, B.
+3. dfs(B): Mark B visited. Adjacency list: A, C, E, G. A and C are visited. Go to next unvisited neighbor, E.
+4. dfs(E): Mark E visited. Adjacency list: G, F, B. Go to first unvisited neighbor, G.
+5. dfs(G): Mark G visited. Adjacency list: F, B. Go to first unvisited neighbor, F.
+6. dfs(F): Mark F visited. Adjacency list: G, E. Both are visited. Return to G.
+   - Backtrack to dfs(G): Next neighbor B is visited. Return to E.
+   - Backtrack to dfs(E): Next neighbor F is visited, B is visited. Return to B.
+   - Backtrack to dfs(B): Next neighbor G is visited. Return to C.
+7. Backtrack to dfs(C): Next unvisited neighbor is D.
+8. dfs(D): Mark D visited. Adjacency list: C, A. Both are visited. Return to C.
+   - Backtrack to dfs(C): All neighbors checked. Return to A.
+   - Backtrack to dfs(A): Neighbors B and D are already visited. Traversal complete.
+
+--------------------------------------------------
+
+

@@ -1,0 +1,29 @@
+
+Task 4: Shortest Path (Dijkstra's Algorithm) Trace
+
+Target: Shortest path from Edinburgh to Dundee.
+
+Initial Setup:
+- Edinburgh: 0
+- All other cities: Infinity
+- Unvisited Set: {Edinburgh, Glasgow, Stirling, Perth, Dundee}
+
+Detailed Trace:
+1. Current Node: Edinburgh (0)
+   - Neighbors: Stirling (0 + 50 = 50), Glasgow (0 + 70 = 70), Perth (0 + 100 = 100)
+   - Mark Edinburgh visited.
+2. Current Node: Stirling (50)
+   - Neighbors: Perth (50 + 40 = 90), Glasgow (50 + 50 = 100 -> keep 70)
+   - Mark Stirling visited.
+3. Current Node: Glasgow (70)
+   - No shorter paths to unvisited neighbors.
+   - Mark Glasgow visited.
+4. Current Node: Perth (90)
+   - Neighbors: Dundee (90 + 60 = 150)
+   - Mark Perth visited.
+5. Current Node: Dundee (150)
+   - Destination reached.
+
+Result:
+- Shortest Path: Edinburgh -> Stirling -> Perth -> Dundee
+- Total Distance: 150
